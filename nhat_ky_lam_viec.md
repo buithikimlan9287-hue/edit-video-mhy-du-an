@@ -237,3 +237,6 @@
 
 ## 2026-12-18 — Thêm quy tắc push GitHub vào nếp làm việc
 - Skill nep-lam-viec mục 3: xong mỗi tác vụ phải commit + push cả 2 kho riêng tư (du-an, skills).
+
+## 2026-12-18 — Công khai 2 kho GitHub
+- Theo yêu cầu người dùng: che thông tin cá nhân (tên máy, tên Wi-Fi, ID trang/quảng cáo, tên danh bạ, tên người dùng Windows → $HOME), gộp lịch sử thành 1 commit sạch, đẩy đè, rồi chuyển 2 kho edit-video-mhy-du-an và edit-video-mhy-skills sang CÔNG KHAI. Quy tắc nep-lam-viec đã cập nhật: kho công khai → không ghi thông tin riêng tư vào file theo dõi.
