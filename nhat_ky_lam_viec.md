@@ -243,3 +243,6 @@
 
 ## 2026-12-18 — Prompt tiếp tục dự án trên máy mới (Windows + Mac)
 - Viết prompt_tiep_tuc_du_an.md (2 prompt dán vào Claude), viết lại cai_dat_may_moi.md (mục Windows, Mac, chung); sửa prep.py chạy được trên Mac (font Phudu đi kèm, HF_HOME chỉ đặt trên Windows); thêm 'trả lời ngắn' vào nep-lam-viec.
+
+## 2026-12-18 — Kịch bản kể chuyện người nhà làm yến cùng
+- Người dùng kể một câu chuyện cá nhân để làm video kể chuyện bằng giọng nhân bản (ElevenLabs thử 1 video). Đã viết lại kịch bản ngắn ~45s có hook + câu hỏi cuối (lưu local trong output/, không đưa lên GitHub). Chờ người dùng duyệt kịch bản và quyết định thu giọng cho ElevenLabs.
