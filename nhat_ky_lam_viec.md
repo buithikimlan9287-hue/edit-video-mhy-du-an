@@ -240,3 +240,6 @@
 
 ## 2026-12-18 — Công khai 2 kho GitHub
 - Theo yêu cầu người dùng: che thông tin cá nhân (tên máy, tên Wi-Fi, ID trang/quảng cáo, tên danh bạ, tên người dùng Windows → $HOME), gộp lịch sử thành 1 commit sạch, đẩy đè, rồi chuyển 2 kho edit-video-mhy-du-an và edit-video-mhy-skills sang CÔNG KHAI. Quy tắc nep-lam-viec đã cập nhật: kho công khai → không ghi thông tin riêng tư vào file theo dõi.
+
+## 2026-12-18 — Prompt tiếp tục dự án trên máy mới (Windows + Mac)
+- Viết prompt_tiep_tuc_du_an.md (2 prompt dán vào Claude), viết lại cai_dat_may_moi.md (mục Windows, Mac, chung); sửa prep.py chạy được trên Mac (font Phudu đi kèm, HF_HOME chỉ đặt trên Windows); thêm 'trả lời ngắn' vào nep-lam-viec.
