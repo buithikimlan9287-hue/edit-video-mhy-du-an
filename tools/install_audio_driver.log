@@ -1,0 +1,38 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261216221645
+Username: DESKTOP-1OTNKQH\SAMSUNG
+RunAs User: DESKTOP-1OTNKQH\SAMSUNG
+Configuration Name: 
+Machine: DESKTOP-1OTNKQH (Microsoft Windows NT 10.0.22631.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File D:\Edit video MHY\tools\install_audio_driver.ps1
+Process ID: 12008
+PSVersion: 5.1.22621.6133
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.22621.6133
+BuildVersion: 10.0.22621.6133
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Selected: Realtek Semiconductor Corp. - Extension - 10.0.231.11
+Selected: Realtek - Extension - 9.21.3690.259
+Selected: Intel(R) Corporation - Extension - 1.0.2391.0
+Selected: Dolby - Extension - 8.322.718.56
+Selected: Realtek Semiconductor Corp. - MEDIA - 6.0.9500.1
+Selected: Realtek - Extension - 9.21.3690.377
+Selected: Realtek - Extension - 9.21.3690.82
+Selected: Realtek Semiconductor Corp. - Extension - 6.0.9500.1
+Selected: Realtek - Extension - 9.21.3690.377
+Download result: 2
+Install result: 3  RebootRequired: True
+Microsoft PnP Utility
+
+Scanning for device hardware changes.
+Scan complete.
+DONE
+**********************
+Windows PowerShell transcript end
+End time: 20261216221813
+**********************

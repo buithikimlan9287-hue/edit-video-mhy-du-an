@@ -1,0 +1,26 @@
+# Chỉ theo dõi script và tài liệu; bỏ qua môi trường, model, video, âm thanh
+.venv/
+.tools/
+output/
+giong_toi/
+mau_tiktok/
+Video cần edit/
+__pycache__/
+*.pyc
+
+# File media (phòng khi nằm lẫn ở thư mục khác)
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.jpg
+*.jpeg
+*.png
+*.onnx
+*.bin
+*.safetensors
