@@ -292,3 +292,9 @@
 - Nguồn 720p 2,4 Mbps (đã nén sẵn) → báo chị gửi bản .MOV gốc nếu còn.
 - File: output\20261220_IMG_2285\an_thu_truoc_chia_tui_yen_v1.mp4, kich_ban.md, plan.json
 - Còn: chờ chị xác nhận trong túi là yến tươi làm sạch sẵn.
+
+## 2026-12-20 — IMG_2285 bản v2 (bỏ 2s đầu, tiêu đề kiểu kênh mẫu)
+- Yêu cầu: cắt đoạn đầu không có người; tiêu đề giống kênh @thuycontentthuonghieu (chữ đậm to + dòng viết tay).
+- Đã làm: bỏ 2s đầu (plan_v2.json); tiêu đề "NẾM TRƯỚC" Phudu 900 vàng kem + "rồi mới bán cho khách" Dancing Script; 46s, -14,2 LUFS.
+- Font viết tay có sẵn trên Windows (Gabriola, Segoe Script) thiếu dấu tiếng Việt → chị đồng ý tải Dancing Script (Google Fonts, OFL) vào skill fonts\DancingScript-VF.ttf.
+- File: output\20261220_IMG_2285\nem_truoc_chia_tui_yen_tieu_de_v2.mp4
