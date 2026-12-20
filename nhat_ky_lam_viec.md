@@ -285,3 +285,10 @@
 ## 2026-12-20 — Chị xác nhận IMG_3611 là yến tinh chế
 - Không cần sửa video.
 
+
+## 2026-12-20 — Edit IMG_2285 (ăn thử trước, chia túi yến)
+- Yêu cầu: edit video IMG_2285.mp4, làm tiêu đề theo kiểu kênh @thuycontentthuonghieu.
+- Đã làm: cắt thô, 12 câu phụ đề không icon, tiêu đề 3,5s đầu "Ăn thử trước / rồi mới chia cho khách" (Cambria đậm + Cambria nghiêng vàng; Georgia nghiêng lỗi dấu tiếng Việt), màn kết logo 4s, nhạc nhẹ, -14,1 LUFS, 48s.
+- Nguồn 720p 2,4 Mbps (đã nén sẵn) → báo chị gửi bản .MOV gốc nếu còn.
+- File: output\20261220_IMG_2285\an_thu_truoc_chia_tui_yen_v1.mp4, kich_ban.md, plan.json
+- Còn: chờ chị xác nhận trong túi là yến tươi làm sạch sẵn.
