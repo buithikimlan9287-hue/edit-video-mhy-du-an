@@ -246,3 +246,9 @@
 
 ## 2026-12-18 — Kịch bản kể chuyện người nhà làm yến cùng
 - Người dùng kể một câu chuyện cá nhân để làm video kể chuyện bằng giọng nhân bản (ElevenLabs thử 1 video). Đã viết lại kịch bản ngắn ~45s có hook + câu hỏi cuối (lưu local trong output/, không đưa lên GitHub). Chờ người dùng duyệt kịch bản và quyết định thu giọng cho ElevenLabs.
+
+## 2026-12-20 — Edit video chị gửi (yến chưng xếp khay)
+- Yêu cầu: edit video .mov chị gửi (phiên landing page) thành video dọc TikTok có phụ đề.
+- Đã làm: prep (cắt thô bỏ 0,6s đầu + 0,3s cuối); video không có lời → không lồng giọng AI, dựng bằng giongthat.py: 12 câu phụ đề chữ chạy hài kiểu storytelling + icon + nhạc nhẹ + tiếng gốc. Đo -16,2 LUFS, khung hình kiểm tra ổn.
+- File tạo: output\20261220_video_chi_gui\yen_chung_xep_khay_phude_v1.mp4, kich_ban.md, plan_giongthat.json
+- Còn dang dở: nguồn chỉ 720p ~2 Mbps (hơi mờ) → xin file gốc qua LocalSend; chị kiểm tra 2 dòng ⚠️ trong kich_ban.md (táo đỏ, thoại khách).
