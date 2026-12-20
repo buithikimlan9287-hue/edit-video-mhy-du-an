@@ -270,3 +270,7 @@
 ## 2026-12-20 — Thử cách gửi video nét
 - Video Zalo và IMG_3891.mp4 vẫn 720p (đã bị nén sẵn). Chị quay mới IMG_3929.MOV, gửi qua Tệp → nhận nguyên 1080p HEVC 10 Mbps. Đã ghi cách gửi vào skill + memory.
 
+
+## 2026-12-20 — Gửi video bình thường cũng nét
+- IMG_3611.mov gửi bình thường vẫn 1080p 12 Mbps → chat không nén. Đã sửa skill + memory.
+
