@@ -258,3 +258,7 @@
 - Đã làm: viết lại 12 câu phụ đề; tự tạo nhạc beat 118 BPM + riser; màn kết 4s nền be kem với logo đỏ gốc + liên hệ; ghép bằng ffmpeg (xfade), -14,9 LUFS.
 - File tạo: output\20261220_video_chi_gui\yen_chung_xep_khay_logo_v2.mp4, kich_ban_v2.md, plan_v2.json, man_ket_logo.png, nhac_beat_viral.wav
 - Còn dang dở: chị duyệt; xác nhận táo đỏ / hạt sen; chị muốn gửi file gốc qua chat (không cần LocalSend).
+
+## 2026-12-20 — Chị xác nhận chi tiết video v2
+- Chị xác nhận đúng táo đỏ + hạt sen; đã bỏ dấu ⚠️ trong kich_ban_v2.md và cập nhật HANDOVER.
+
