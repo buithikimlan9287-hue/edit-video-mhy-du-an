@@ -252,3 +252,9 @@
 - Đã làm: prep (cắt thô bỏ 0,6s đầu + 0,3s cuối); video không có lời → không lồng giọng AI, dựng bằng giongthat.py: 12 câu phụ đề chữ chạy hài kiểu storytelling + icon + nhạc nhẹ + tiếng gốc. Đo -16,2 LUFS, khung hình kiểm tra ổn.
 - File tạo: output\20261220_video_chi_gui\yen_chung_xep_khay_phude_v1.mp4, kich_ban.md, plan_giongthat.json
 - Còn dang dở: nguồn chỉ 720p ~2 Mbps (hơi mờ) → xin file gốc qua LocalSend; chị kiểm tra 2 dòng ⚠️ trong kich_ban.md (táo đỏ, thoại khách).
+
+## 2026-12-20 — Video yến chưng xếp khay bản v2 (logo + nhạc beat)
+- Yêu cầu: chữ chạy theo hành động, từ gợi vị giác; nhạc/hiệu ứng viral; cuối video chèn logo.
+- Đã làm: viết lại 12 câu phụ đề; tự tạo nhạc beat 118 BPM + riser; màn kết 4s nền be kem với logo đỏ gốc + liên hệ; ghép bằng ffmpeg (xfade), -14,9 LUFS.
+- File tạo: output\20261220_video_chi_gui\yen_chung_xep_khay_logo_v2.mp4, kich_ban_v2.md, plan_v2.json, man_ket_logo.png, nhac_beat_viral.wav
+- Còn dang dở: chị duyệt; xác nhận táo đỏ / hạt sen; chị muốn gửi file gốc qua chat (không cần LocalSend).
