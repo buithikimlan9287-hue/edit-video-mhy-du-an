@@ -274,3 +274,10 @@
 ## 2026-12-20 — Gửi video bình thường cũng nét
 - IMG_3611.mov gửi bình thường vẫn 1080p 12 Mbps → chat không nén. Đã sửa skill + memory.
 
+
+## 2026-12-20 — Edit IMG_3611 (tổ yến tinh chế) phong cách chuyên nghiệp
+- Yêu cầu: edit chuyên nghiệp, không nhiều icon (chị chê trẻ con).
+- Đã làm: video 1080p không lời 18s → 5 câu chữ ngắn không icon, nhạc piano nhẹ, màn kết logo 4s; -14,6 LUFS.
+- File: output\20261220_IMG_3611\to_yen_tinh_che_chuyen_nghiep_v1.mp4, kich_ban.md, plan.json
+- Còn: chị xác nhận 'tinh chế'. Đã lưu memory: ít icon.
+
