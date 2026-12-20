@@ -266,3 +266,7 @@
 ## 2026-12-20 — Bỏ yêu cầu LocalSend
 - Chị dặn: không bắt gửi qua LocalSend nữa, chị gửi thẳng vào chat. Đã sửa skill edit-video-mhy + memory.
 
+
+## 2026-12-20 — Thử cách gửi video nét
+- Video Zalo và IMG_3891.mp4 vẫn 720p (đã bị nén sẵn). Chị quay mới IMG_3929.MOV, gửi qua Tệp → nhận nguyên 1080p HEVC 10 Mbps. Đã ghi cách gửi vào skill + memory.
+
