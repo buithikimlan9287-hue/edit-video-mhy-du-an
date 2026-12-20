@@ -262,3 +262,7 @@
 ## 2026-12-20 — Chị xác nhận chi tiết video v2
 - Chị xác nhận đúng táo đỏ + hạt sen; đã bỏ dấu ⚠️ trong kich_ban_v2.md và cập nhật HANDOVER.
 
+
+## 2026-12-20 — Bỏ yêu cầu LocalSend
+- Chị dặn: không bắt gửi qua LocalSend nữa, chị gửi thẳng vào chat. Đã sửa skill edit-video-mhy + memory.
+
